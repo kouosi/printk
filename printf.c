@@ -308,18 +308,18 @@ void vwprintk(struct stream *restrict stream, const char *restrict fmt, va_list 
         length = FMT_LEN_NONE;
         switch (*fmt) {
         case 'h':
-            flags = FMT_LEN_H;
+            length = FMT_LEN_H;
             fmt++;
             if (*fmt == 'h') {
-                flags = FMT_LEN_HH;
+                length = FMT_LEN_HH;
                 fmt++;
             }
             break;
         case 'l':
-            flags = FMT_LEN_L;
+            length = FMT_LEN_L;
             fmt++;
             if (*fmt == 'l') {
-                flags = FMT_LEN_LL;
+                length = FMT_LEN_LL;
                 fmt++;
             }
             break;
